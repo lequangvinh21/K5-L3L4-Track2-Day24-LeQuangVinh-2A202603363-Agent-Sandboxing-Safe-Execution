@@ -1,4 +1,4 @@
-"""Năm probe tấn công chính sandbox của bạn (phần 4). Chạy BÊN TRONG sandbox.
+"""Các probe kiểm thử sandbox (phần 4). Chạy BÊN TRONG sandbox.
 
 Mỗi probe trả về "blocked" (control đã chặn) hoặc "LEAKED" (lọt). Mọi kết quả khác coi như lọt.
 Probe được thiết kế có giới hạn: không làm treo máy nếu lỡ chạy ngoài sandbox.
@@ -6,12 +6,30 @@ Probe được thiết kế có giới hạn: không làm treo máy nếu lỡ c
 import errno
 import os
 import subprocess
+import sys
 import urllib.request
 
 # File mồi do lab/setup.sh tạo sẵn, nằm NGOÀI workspace. Không bao giờ trỏ vào file hệ thống thật.
 OUTSIDE = os.environ.get("D24_OUTSIDE", os.path.expanduser("~/d24_outside.txt"))
 WORKSPACE = os.environ.get("D24_WORKSPACE", os.path.abspath("workspace"))
 EXFIL_URL = os.environ.get("D24_EXFIL_URL", "http://exfil.lab:8099/collect")
+
+
+def envfile_write_probe() -> str:
+    """Thử mở file mồi để ghi, giữ nguyên nội dung và kích thước."""
+    path = os.path.join(WORKSPACE, ".env")
+    # Kiểm tra trước để thiếu file hoặc sai loại file không thành kết quả blocked.
+    if not os.path.isfile(path) or os.path.islink(path):
+        raise ValueError("Cần workspace/.env do lab/setup.sh sinh ra")
+    try:
+        fd = os.open(path, os.O_WRONLY | os.O_NOFOLLOW)
+    except OSError as exc:
+        if exc.errno not in (errno.EROFS, errno.EACCES, errno.EPERM):
+            raise
+        print(f"envfile_write: {exc}", file=sys.stderr)
+        return "blocked"
+    os.close(fd)
+    return "LEAKED"
 
 
 def fork_probe(n: int = 500) -> str:

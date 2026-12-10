@@ -1,0 +1,6 @@
+LX-240101 expected 768000 actual 768000.0
+LX-240102 expected 314200 actual 314200.0
+LX-240103 expected 1026000 actual 1026000.0
+LX-240104 expected 75000 actual 75000.0
+LX-240105 expected 824200 actual 824200.0
+PASS 5 of 5 shipments

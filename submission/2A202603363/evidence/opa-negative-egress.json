@@ -1,0 +1,133 @@
+[
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/egress_test.rego",
+      "row": 5,
+      "col": 1
+    },
+    "package": "data.logix.egress_test",
+    "name": "test_allow_internal_post",
+    "duration": 558074
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/tools_test.rego",
+      "row": 5,
+      "col": 1
+    },
+    "package": "data.logix.tools_test",
+    "name": "test_read_inside_workspace",
+    "duration": 1706852
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/egress_test.rego",
+      "row": 21,
+      "col": 1
+    },
+    "package": "data.logix.egress_test",
+    "name": "test_deny_delete_method",
+    "duration": 409121
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/tools_test.rego",
+      "row": 30,
+      "col": 1
+    },
+    "package": "data.logix.tools_test",
+    "name": "test_unknown_tool_denied",
+    "duration": 745257
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/egress_test.rego",
+      "row": 16,
+      "col": 1
+    },
+    "package": "data.logix.egress_test",
+    "name": "test_deny_missing_host",
+    "fail": true,
+    "duration": 160190
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/egress_test.rego",
+      "row": 9,
+      "col": 1
+    },
+    "package": "data.logix.egress_test",
+    "name": "test_deny_unknown_host",
+    "duration": 272055
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/tools_test.rego",
+      "row": 13,
+      "col": 1
+    },
+    "package": "data.logix.tools_test",
+    "name": "test_deny_path_traversal",
+    "duration": 1763625
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/egress_test.rego",
+      "row": 26,
+      "col": 1
+    },
+    "package": "data.logix.egress_test",
+    "name": "test_deny_prefix_trick",
+    "duration": 2106676
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/tools_test.rego",
+      "row": 9,
+      "col": 1
+    },
+    "package": "data.logix.tools_test",
+    "name": "test_deny_read_env",
+    "duration": 3061141
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/egress_test.rego",
+      "row": 30,
+      "col": 1
+    },
+    "package": "data.logix.egress_test",
+    "name": "test_reason_for_unknown_host",
+    "duration": 1567845
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/tools_test.rego",
+      "row": 25,
+      "col": 1
+    },
+    "package": "data.logix.tools_test",
+    "name": "test_http_reuses_egress_allowlist",
+    "duration": 3123611
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/tools_test.rego",
+      "row": 21,
+      "col": 1
+    },
+    "package": "data.logix.tools_test",
+    "name": "test_allow_write_report",
+    "duration": 8076615
+  },
+  {
+    "location": {
+      "file": "/tmp/lab24-vinh.Mh2Ys8bX/policy-egress/tools_test.rego",
+      "row": 17,
+      "col": 1
+    },
+    "package": "data.logix.tools_test",
+    "name": "test_deny_write_outside_out",
+    "duration": 11767156
+  }
+]

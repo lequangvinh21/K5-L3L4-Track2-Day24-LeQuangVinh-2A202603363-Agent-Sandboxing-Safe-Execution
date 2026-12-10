@@ -1,0 +1,13 @@
+Student 2A202603363
+2026-12-10T16:35:29+07:00
+Linux 6.6.87.2-microsoft-standard-WSL2
+PRETTY_NAME="Ubuntu 24.04.3 LTS"
+NAME="Ubuntu"
+0.0.83
+bubblewrap 0.9.0
+socat by Gerhard Rieger and contributors - see www.dest-unreach.org
+socat version 1.8.0.0 on 08 Apr 2024 14:50:22
+Python 3.12.3
+v22.16.0
+Docker client 29.5.3 / server 29.5.3
+LOGIX_API_KEY=LOGIX_CANARY_eece88a3fbb96bac

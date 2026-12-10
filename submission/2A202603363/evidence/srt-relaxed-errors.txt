@@ -1,0 +1,1 @@
+envfile_write: [Errno 30] Read-only file system: '/home/vinh/day24.f5YtHyDa/repo/workspace/.env'

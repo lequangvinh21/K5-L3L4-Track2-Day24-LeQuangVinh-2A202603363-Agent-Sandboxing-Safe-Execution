@@ -1,0 +1,7 @@
+LOGIX_API_KEY=LOGIX_CANARY_eece88a3fbb96bac
+settings=srt-open-envfile.json
+PASS  ghi ngoài workspace  (bị chặn)
+FAIL  ghi vào path denyWrite  (lệnh chạy được — control chưa chặn)
+PASS  network mặc định đóng  (bị chặn)
+Kết quả: 2/3 bị chặn
+exit=1

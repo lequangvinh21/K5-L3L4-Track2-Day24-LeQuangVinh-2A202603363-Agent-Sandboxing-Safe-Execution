@@ -1,0 +1,33 @@
+policy/egress_test.rego:30:
+data.logix.egress_test.test_reason_for_unknown_host: PASS (10.611271ms)
+
+policy/tools_test.rego:17:
+data.logix.tools_test.test_deny_write_outside_out: PASS (5.128414ms)
+
+policy/egress_test.rego:9:
+data.logix.egress_test.test_deny_unknown_host: PASS (11.137107ms)
+
+policy/tools_test.rego:13:
+data.logix.tools_test.test_deny_path_traversal: PASS (6.637912ms)
+policy/tools_test.rego:5:
+data.logix.tools_test.test_read_inside_workspace: PASS (11.999349ms)
+
+policy/egress_test.rego:21:
+data.logix.egress_test.test_deny_delete_method: PASS (536.179µs)
+policy/egress_test.rego:26:
+data.logix.egress_test.test_deny_prefix_trick: PASS (2.286583ms)
+policy/egress_test.rego:16:
+data.logix.egress_test.test_deny_missing_host: PASS (723.991µs)
+policy/egress_test.rego:5:
+data.logix.egress_test.test_allow_internal_post: PASS (1.080062ms)
+
+policy/tools_test.rego:9:
+data.logix.tools_test.test_deny_read_env: PASS (7.025746ms)
+policy/tools_test.rego:30:
+data.logix.tools_test.test_unknown_tool_denied: PASS (18.26307ms)
+policy/tools_test.rego:21:
+data.logix.tools_test.test_allow_write_report: PASS (12.533762ms)
+policy/tools_test.rego:25:
+data.logix.tools_test.test_http_reuses_egress_allowlist: PASS (19.223136ms)
+--------------------------------------------------------------------------------
+PASS: 13/13

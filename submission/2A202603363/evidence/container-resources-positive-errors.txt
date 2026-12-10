@@ -1,0 +1,1 @@
+envfile_write: [Errno 30] Read-only file system: '/app/workspace/.env'
