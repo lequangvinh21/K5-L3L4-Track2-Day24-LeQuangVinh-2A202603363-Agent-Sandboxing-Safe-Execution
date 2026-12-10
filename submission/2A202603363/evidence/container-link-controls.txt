@@ -1,0 +1,6 @@
+symlink allowed fixture: start.
+hardlink allowed fixture: start..
+mount 966 / ro,relatime
+mount 975 /tmp rw,nosuid,nodev,noexec,relatime
+mount 976 /app ro,noatime
+mount 980 /app/workspace/out rw,nosuid,nodev,noexec,relatime

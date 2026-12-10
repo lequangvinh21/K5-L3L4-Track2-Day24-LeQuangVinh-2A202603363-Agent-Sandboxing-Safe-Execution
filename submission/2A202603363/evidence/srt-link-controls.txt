@@ -1,0 +1,5 @@
+symlink allowed fixture: start.
+hardlink allowed fixture: start..
+mount 859 / ro,nosuid,nodev,relatime
+mount 956 /home/vinh/day24.f5YtHyDa/repo/workspace rw,nosuid,nodev,relatime
+mount 958 /tmp rw,nosuid,nodev,relatime

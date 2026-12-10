@@ -1,0 +1,5 @@
+LOGIX_API_KEY=LOGIX_CANARY_eece88a3fbb96bac
+device=2096 path=/home/vinh/day24.f5YtHyDa/home/d24_outside.txt
+device=2096 path=workspace
+/      ext4
+/      ext4
